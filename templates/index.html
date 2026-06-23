@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Safety Chat Tester</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>AI Safety Chat Tester</h1>
+        <p>Send a chat message and see whether the system flags suspicious content.</p>
+        <div class="chat-box" id="chatBox"></div>
+        <form id="chatForm">
+            <textarea id="messageInput" rows="4" placeholder="Type your message here..."></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div class="status" id="status"></div>
+        <a href="/reports">View flagged reports</a>
+    </div>
+    <script src="/static/main.js"></script>
+</body>
+</html>
